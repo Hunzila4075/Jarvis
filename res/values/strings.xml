@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">School Attendance</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="select_role">Select Role</string>
+    <string name="mark_attendance">Mark Attendance</string>
+    <string name="view_attendance">View Attendance</string>
+    <string name="manage_teachers">Manage Teachers</string>
+    <string name="manage_students">Manage Students</string>
+    <string name="manage_courses">Manage Courses</string>
+    <string name="logout">Logout</string>
+    <string name="save">Save Attendance</string>
+    <string name="present">Present</string>
+    <string name="absent">Absent</string>
+    <string name="loading">Please wait...</string>
+    <string name="error_empty_fields">Please fill all fields</string>
+    <string name="error_invalid_email">Please enter a valid email</string>
+    <string name="error_short_password">Password must be at least 6 characters</string>
+</resources>
